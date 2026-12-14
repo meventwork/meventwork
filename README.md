@@ -16,6 +16,9 @@ Our goal is to help developers capture events, verify their integrity against tr
 | [Indexer](https://github.com/meventwork/mevent-indexer) | EVM RPC log adapter |
 | [Verifier](https://github.com/meventwork/mevent-verifier) | Receipt root comparison |
 | [CLI](https://github.com/meventwork/mevent-cli) | Command-line client |
+| [Node](https://github.com/meventwork/mevent-node) | Signed operator attestations |
+| [Contracts](https://github.com/meventwork/mevent-contracts) | Local commitment registry prototype |
+| [Infra](https://github.com/meventwork/mevent-infra) | Local container tooling |
 | [Examples](https://github.com/meventwork/mevent-examples) | Local integration tests |
 | [Docs](https://github.com/meventwork/mevent-docs) | Developer guide |
 | [Specs](https://github.com/meventwork/mevent-specs) | Protocol boundaries |
