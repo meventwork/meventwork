@@ -1,16 +1,23 @@
-## Hi there 👋
+# Mevent
 
-<!--
-**meventwork/meventwork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Every Event. Accounted For.**
 
-Here are some ideas to get you started:
+Developing event continuity infrastructure for blockchain applications, with Robinhood Chain as the intended first ecosystem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our goal is to help developers capture events, verify their integrity against trustworthy sources, and recover interrupted delivery.
+
+| Repository | Purpose |
+| --- | --- |
+| [Mevent](https://github.com/meventwork/mevent) | Website and interactive Studio preview |
+| [Core](https://github.com/meventwork/mevent-core) | Reconciliation and block continuity |
+| [API](https://github.com/meventwork/mevent-api) | Local reconciliation service |
+| [SDK](https://github.com/meventwork/mevent-sdk) | Developer client |
+| [MCP](https://github.com/meventwork/mevent-mcp) | Read-only agent tools |
+| [Indexer](https://github.com/meventwork/mevent-indexer) | EVM RPC log adapter |
+| [Verifier](https://github.com/meventwork/mevent-verifier) | Receipt root comparison |
+| [CLI](https://github.com/meventwork/mevent-cli) | Command-line client |
+| [Examples](https://github.com/meventwork/mevent-examples) | Local integration tests |
+| [Docs](https://github.com/meventwork/mevent-docs) | Developer guide |
+| [Specs](https://github.com/meventwork/mevent-specs) | Protocol boundaries |
+
+Early development. Local fixtures and supplied reference sets are not authenticated chain data. No official Robinhood partnership, token launch or production deployment is claimed.
