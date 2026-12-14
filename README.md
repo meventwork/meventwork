@@ -6,7 +6,7 @@ Developing event continuity infrastructure for blockchain applications, with Rob
 
 Our goal is to help developers capture events, verify their integrity against trustworthy sources, and recover interrupted delivery.
 
-[Website & Studio](https://meventwork.github.io/mevent/) · [Developer documentation](https://github.com/meventwork/mevent-docs) · [Protocol specifications](https://github.com/meventwork/mevent-specs) · [X](https://x.com/MeventWorks)
+[Website & Studio](https://mevent.host/) · [Developer documentation](https://github.com/meventwork/mevent-docs) · [Protocol specifications](https://github.com/meventwork/mevent-specs) · [X](https://x.com/MeventWorks)
 
 ## Start building
 
